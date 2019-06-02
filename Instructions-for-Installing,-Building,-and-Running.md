@@ -3,7 +3,7 @@
 ## Using Intellij IDEA
 
 * Clone the project on the command line, then go to `File > Open...` and select it.
-    * Alternatively, go to `File > New > Project from Version Control > git` and use `https:/github.com/etomica/etomica`.
+    * Alternatively, go to `File > New > Project from Version Control > git` and use `https://github.com/etomica/etomica`.
         If you use this option, you will need to click "Import Gradle project" in the notification popup before proceeding.
 
 * At this point you should be in the "Import Project from Gradle" dialog. Make sure 
